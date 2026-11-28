@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-11-28T06:59:53.598Z",
+  "lastUpdated": "2026-11-28T19:43:46.495Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "pubDate": "Nov 28, 2026",
+      "excerpt": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connecte..."
+    },
+    {
+      "id": 2,
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
       "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
       "pubDate": "Nov 27, 2026",
       "excerpt": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an..."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
       "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
       "pubDate": "Nov 27, 2026",
       "excerpt": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote..."
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
       "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
       "pubDate": "Nov 27, 2026",
       "excerpt": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set o..."
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
       "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
       "pubDate": "Nov 27, 2026",
       "excerpt": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distr..."
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
       "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
       "pubDate": "Nov 27, 2026",
       "excerpt": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the coun..."
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
       "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
       "pubDate": "Nov 27, 2026",
       "excerpt": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote co..."
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
       "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
       "pubDate": "Nov 26, 2026",
       "excerpt": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happen..."
-    },
-    {
-      "id": 8,
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "pubDate": "Nov 26, 2026",
-      "excerpt": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of de..."
     }
   ]
 }
