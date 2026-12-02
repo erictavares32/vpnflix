@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-01T01:29:15.530Z",
+  "lastUpdated": "2026-12-02T01:42:39.953Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence ..."
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to inf..."
     },
     {
       "id": 2,
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners&#039; internet bandwidth, XLab, the threat researc..."
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "AI models at Google and Anthropic independently found a critical flaw in EDK II&#039;s network-boot code months before its October disclosure, the two..."
     },
     {
       "id": 3,
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data an..."
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#039; API Keys",
+      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the p..."
     },
     {
       "id": 4,
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "A job interview, a payment email, a software update. It&#039;s getting harder to tell which parts of a normal workday need a second look. Even a real ..."
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered ..."
     },
     {
       "id": 5,
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without crede..."
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting oblig..."
     },
     {
       "id": 6,
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI towar..."
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be com..."
     },
     {
       "id": 7,
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "RubyGems.org, the central registry for the Ruby community&#039;s gems, has fixed a critical flaw that let any account with a push-capable API key feed..."
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Pr..."
     },
     {
       "id": 8,
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "pubDate": "Nov 30, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&#039;s designed to..."
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "pubDate": "Dec 1, 2026",
+      "excerpt": "A crafted USB device can make an unpatched Linux machine run an attacker&#039;s command as root, without anyone logging in, mounting a drive, or click..."
     }
   ]
 }
