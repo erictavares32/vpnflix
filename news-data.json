@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-02T01:42:39.953Z",
+  "lastUpdated": "2026-12-03T06:39:27.104Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "A pro-Iranian group has been linked to a &quot;sustained campaign&quot; targeting internet-exposed industrial control systems (ICS) spanning water, wa..."
+    },
+    {
+      "id": 2,
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "pubDate": "Dec 2, 2026",
+      "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descri..."
+    },
+    {
+      "id": 3,
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "pubDate": "Dec 2, 2026",
+      "excerpt": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if..."
+    },
+    {
+      "id": 4,
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "pubDate": "Dec 2, 2026",
+      "excerpt": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security fl..."
+    },
+    {
+      "id": 5,
+      "title": "Foundational Doesn&#039;t Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "pubDate": "Dec 2, 2026",
+      "excerpt": "Almost every time I talk with people about AI, it&#039;s being pushed from the top down. Leadership decides the company needs it, and people in HR, fi..."
+    },
+    {
+      "id": 6,
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims&#039; Screens",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "pubDate": "Dec 2, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that&#039;s capable of taking control of infected device..."
+    },
+    {
+      "id": 7,
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "pubDate": "Dec 2, 2026",
+      "excerpt": "Microsoft has disclosed details of a &quot;rapid, adaptive intrusion&quot; at an unspecified internet service provider (ISP) that involved the use of ..."
+    },
+    {
+      "id": 8,
       "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
       "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
       "pubDate": "Dec 1, 2026",
       "excerpt": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to inf..."
-    },
-    {
-      "id": 2,
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "AI models at Google and Anthropic independently found a critical flaw in EDK II&#039;s network-boot code months before its October disclosure, the two..."
-    },
-    {
-      "id": 3,
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#039; API Keys",
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the p..."
-    },
-    {
-      "id": 4,
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered ..."
-    },
-    {
-      "id": 5,
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting oblig..."
-    },
-    {
-      "id": 6,
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be com..."
-    },
-    {
-      "id": 7,
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Pr..."
-    },
-    {
-      "id": 8,
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "A crafted USB device can make an unpatched Linux machine run an attacker&#039;s command as root, without anyone logging in, mounting a drive, or click..."
     }
   ]
 }
