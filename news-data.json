@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-03T06:39:27.104Z",
+  "lastUpdated": "2026-12-04T07:38:15.895Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
-      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-      "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-      "pubDate": "Dec 3, 2026",
-      "excerpt": "A pro-Iranian group has been linked to a &quot;sustained campaign&quot; targeting internet-exposed industrial control systems (ICS) spanning water, wa..."
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "pubDate": "Dec 4, 2026",
+      "excerpt": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gang..."
     },
     {
       "id": 2,
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "pubDate": "Dec 2, 2026",
-      "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descri..."
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "pubDate": "Dec 4, 2026",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin f..."
     },
     {
       "id": 3,
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "pubDate": "Dec 2, 2026",
-      "excerpt": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if..."
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "A critical flaw in the Linux kernel&#039;s Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall ru..."
     },
     {
       "id": 4,
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "pubDate": "Dec 2, 2026",
-      "excerpt": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security fl..."
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speed..."
     },
     {
       "id": 5,
-      "title": "Foundational Doesn&#039;t Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "pubDate": "Dec 2, 2026",
-      "excerpt": "Almost every time I talk with people about AI, it&#039;s being pushed from the top down. Leadership decides the company needs it, and people in HR, fi..."
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to ..."
     },
     {
       "id": 6,
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims&#039; Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "pubDate": "Dec 2, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that&#039;s capable of taking control of infected device..."
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "An &quot;active and evolving&quot; campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed Dev..."
     },
     {
       "id": 7,
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "pubDate": "Dec 2, 2026",
-      "excerpt": "Microsoft has disclosed details of a &quot;rapid, adaptive intrusion&quot; at an unspecified internet service provider (ISP) that involved the use of ..."
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security ..."
     },
     {
       "id": 8,
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "pubDate": "Dec 1, 2026",
-      "excerpt": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to inf..."
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "pubDate": "Dec 3, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service..."
     }
   ]
 }
