@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-05T06:50:36.907Z",
+  "lastUpdated": "2026-12-05T20:05:42.570Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "pubDate": "Dec 5, 2026",
+      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week&#039;s U.S. government warning, the two companies sa..."
+    },
+    {
+      "id": 2,
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "pubDate": "Dec 5, 2026",
+      "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations ..."
+    },
+    {
+      "id": 3,
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "pubDate": "Dec 5, 2026",
+      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most..."
+    },
+    {
+      "id": 4,
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "pubDate": "Dec 5, 2026",
+      "excerpt": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environment..."
+    },
+    {
+      "id": 5,
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "pubDate": "Dec 5, 2026",
+      "excerpt": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active ex..."
+    },
+    {
+      "id": 6,
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple&#039;s App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "pubDate": "Dec 5, 2026",
+      "excerpt": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetect..."
+    },
+    {
+      "id": 7,
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
       "pubDate": "Dec 5, 2026",
       "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Ident..."
     },
     {
-      "id": 2,
+      "id": 8,
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "pubDate": "Dec 4, 2026",
       "excerpt": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in atta..."
-    },
-    {
-      "id": 3,
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "pubDate": "Dec 4, 2026",
-      "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that..."
-    },
-    {
-      "id": 4,
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "pubDate": "Dec 4, 2026",
-      "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over det..."
-    },
-    {
-      "id": 5,
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "pubDate": "Dec 4, 2026",
-      "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had alread..."
-    },
-    {
-      "id": 6,
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "pubDate": "Dec 4, 2026",
-      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most..."
-    },
-    {
-      "id": 7,
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "pubDate": "Dec 4, 2026",
-      "excerpt": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the own..."
-    },
-    {
-      "id": 8,
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "pubDate": "Dec 4, 2026",
-      "excerpt": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gang..."
     }
   ]
 }
