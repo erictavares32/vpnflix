@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-08T01:35:51.257Z",
+  "lastUpdated": "2026-12-08T17:54:18.563Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "pubDate": "Dec 8, 2026",
+      "excerpt": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varie..."
+    },
+    {
+      "id": 2,
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "pubDate": "Dec 8, 2026",
+      "excerpt": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user&#039;s service is listening on, s..."
+    },
+    {
+      "id": 3,
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "pubDate": "Dec 8, 2026",
+      "excerpt": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphic..."
+    },
+    {
+      "id": 4,
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "pubDate": "Dec 8, 2026",
+      "excerpt": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n..."
+    },
+    {
+      "id": 5,
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "pubDate": "Dec 8, 2026",
+      "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that&#039;s likely..."
+    },
+    {
+      "id": 6,
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "pubDate": "Dec 8, 2026",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Ex..."
+    },
+    {
+      "id": 7,
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
       "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
       "pubDate": "Dec 7, 2026",
       "excerpt": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each atta..."
     },
     {
-      "id": 2,
+      "id": 8,
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
       "pubDate": "Dec 7, 2026",
       "excerpt": "How much can go wrong while you&#039;re doing everything you&#039;re supposed to? Reading your work email, installing a tool with good reviews, visiti..."
-    },
-    {
-      "id": 3,
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "pubDate": "Dec 7, 2026",
-      "excerpt": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. Whe..."
-    },
-    {
-      "id": 4,
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "pubDate": "Dec 7, 2026",
-      "excerpt": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an att..."
-    },
-    {
-      "id": 5,
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "pubDate": "Dec 7, 2026",
-      "excerpt": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private d..."
-    },
-    {
-      "id": 6,
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "pubDate": "Dec 7, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastr..."
-    },
-    {
-      "id": 7,
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "pubDate": "Dec 7, 2026",
-      "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Mic..."
-    },
-    {
-      "id": 8,
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "pubDate": "Dec 7, 2026",
-      "excerpt": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep A..."
     }
   ]
 }
