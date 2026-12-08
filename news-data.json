@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-07T07:08:16.202Z",
+  "lastUpdated": "2026-12-08T01:35:51.257Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "pubDate": "Dec 7, 2026",
+      "excerpt": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each atta..."
+    },
+    {
+      "id": 2,
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "pubDate": "Dec 7, 2026",
+      "excerpt": "How much can go wrong while you&#039;re doing everything you&#039;re supposed to? Reading your work email, installing a tool with good reviews, visiti..."
+    },
+    {
+      "id": 3,
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "pubDate": "Dec 7, 2026",
+      "excerpt": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. Whe..."
+    },
+    {
+      "id": 4,
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "pubDate": "Dec 7, 2026",
+      "excerpt": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an att..."
+    },
+    {
+      "id": 5,
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "pubDate": "Dec 7, 2026",
+      "excerpt": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private d..."
+    },
+    {
+      "id": 6,
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "pubDate": "Dec 7, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastr..."
+    },
+    {
+      "id": 7,
       "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
       "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
       "pubDate": "Dec 7, 2026",
       "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Mic..."
     },
     {
-      "id": 2,
+      "id": 8,
       "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
       "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
       "pubDate": "Dec 7, 2026",
       "excerpt": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep A..."
-    },
-    {
-      "id": 3,
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "pubDate": "Dec 5, 2026",
-      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week&#039;s U.S. government warning, the two companies sa..."
-    },
-    {
-      "id": 4,
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "pubDate": "Dec 5, 2026",
-      "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations ..."
-    },
-    {
-      "id": 5,
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "pubDate": "Dec 5, 2026",
-      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most..."
-    },
-    {
-      "id": 6,
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "pubDate": "Dec 5, 2026",
-      "excerpt": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environment..."
-    },
-    {
-      "id": 7,
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "pubDate": "Dec 5, 2026",
-      "excerpt": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active ex..."
-    },
-    {
-      "id": 8,
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple&#039;s App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "pubDate": "Dec 5, 2026",
-      "excerpt": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetect..."
     }
   ]
 }
