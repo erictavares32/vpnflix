@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-09T03:28:57.007Z",
+  "lastUpdated": "2026-12-09T20:16:37.564Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository da..."
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations acros..."
     },
     {
       "id": 2,
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven &qu..."
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid progr..."
     },
     {
       "id": 3,
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it inv..."
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-e..."
     },
     {
       "id": 4,
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varie..."
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run cod..."
     },
     {
       "id": 5,
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user&#039;s service is listening on, s..."
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough fo..."
     },
     {
       "id": 6,
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphic..."
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of ..."
     },
     {
       "id": 7,
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n..."
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification ..."
     },
     {
       "id": 8,
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "pubDate": "Dec 8, 2026",
-      "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that&#039;s likely..."
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "pubDate": "Dec 9, 2026",
+      "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server&#039;s memory to anyone who can reach it over the network...."
     }
   ]
 }
