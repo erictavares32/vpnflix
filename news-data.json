@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-09T20:16:37.564Z",
+  "lastUpdated": "2026-12-10T13:47:29.126Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "The Hacker&#039;s Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "pubDate": "Dec 10, 2026",
+      "excerpt": "Your security team sees PowerShell running on an endpoint. It&#039;s a legitimate Windows utility, used every day by IT administrators.\n\nBut this time..."
+    },
+    {
+      "id": 2,
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "pubDate": "Dec 10, 2026",
+      "excerpt": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate ..."
+    },
+    {
+      "id": 3,
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "pubDate": "Dec 10, 2026",
+      "excerpt": "A critical flaw in Apache HTTP Server&#039;s HTTP/2 module allows a remote attacker to corrupt the server&#039;s memory, crash one of its child proces..."
+    },
+    {
+      "id": 4,
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "pubDate": "Dec 10, 2026",
+      "excerpt": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data ..."
+    },
+    {
+      "id": 5,
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "pubDate": "Dec 10, 2026",
+      "excerpt": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 s..."
+    },
+    {
+      "id": 6,
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "pubDate": "Dec 10, 2026",
+      "excerpt": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in th..."
+    },
+    {
+      "id": 7,
       "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
       "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
       "pubDate": "Dec 9, 2026",
       "excerpt": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations acros..."
     },
     {
-      "id": 2,
+      "id": 8,
       "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
       "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
       "pubDate": "Dec 9, 2026",
       "excerpt": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid progr..."
-    },
-    {
-      "id": 3,
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "pubDate": "Dec 9, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-e..."
-    },
-    {
-      "id": 4,
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "pubDate": "Dec 9, 2026",
-      "excerpt": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run cod..."
-    },
-    {
-      "id": 5,
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "pubDate": "Dec 9, 2026",
-      "excerpt": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough fo..."
-    },
-    {
-      "id": 6,
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "pubDate": "Dec 9, 2026",
-      "excerpt": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of ..."
-    },
-    {
-      "id": 7,
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "pubDate": "Dec 9, 2026",
-      "excerpt": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification ..."
-    },
-    {
-      "id": 8,
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "pubDate": "Dec 9, 2026",
-      "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server&#039;s memory to anyone who can reach it over the network...."
     }
   ]
 }
