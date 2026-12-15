@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-14T07:30:25.471Z",
+  "lastUpdated": "2026-12-15T09:47:30.264Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "pubDate": "Dec 13, 2026",
-      "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an a..."
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "pubDate": "Dec 15, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vu..."
     },
     {
       "id": 2,
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "pubDate": "Dec 12, 2026",
-      "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said ye..."
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "pubDate": "Dec 15, 2026",
+      "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that&#039;s designed to steal banking credentials from Ban..."
     },
     {
       "id": 3,
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "pubDate": "Dec 12, 2026",
-      "excerpt": "A breach of HashiCorp&#039;s HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a &quot;small subset&..."
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "pubDate": "Dec 14, 2026",
+      "excerpt": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious cam..."
     },
     {
       "id": 4,
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "pubDate": "Dec 12, 2026",
-      "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the Neme..."
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "pubDate": "Dec 14, 2026",
+      "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware grou..."
     },
     {
       "id": 5,
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "pubDate": "Dec 12, 2026",
-      "excerpt": "Attackers suspected of belonging to Russia&#039;s Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# sou..."
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "pubDate": "Dec 14, 2026",
+      "excerpt": "A lot of security advice boils down to checking who sent you something. This week, that wouldn&#039;t have helped much.\n\nAttackers used a plugin’s own..."
     },
     {
       "id": 6,
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "pubDate": "Dec 11, 2026",
-      "excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based sh..."
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "pubDate": "Dec 14, 2026",
+      "excerpt": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa&#039;s Predator spyware used to break into phones from at least ..."
     },
     {
       "id": 7,
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "pubDate": "Dec 11, 2026",
-      "excerpt": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat in..."
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "pubDate": "Dec 14, 2026",
+      "excerpt": "Threat actors compromised &quot;zotero-mcp-server,&quot; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to de..."
     },
     {
       "id": 8,
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "pubDate": "Dec 11, 2026",
-      "excerpt": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut a..."
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "pubDate": "Dec 14, 2026",
+      "excerpt": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are use..."
     }
   ]
 }
