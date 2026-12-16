@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-16T16:53:07.103Z",
+  "lastUpdated": "2026-12-16T23:52:00.907Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "New Linux &#039;Dirty Wrap&#039; Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "pubDate": "Dec 16, 2026",
+      "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher al..."
+    },
+    {
+      "id": 2,
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "pubDate": "Dec 16, 2026",
+      "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVS..."
+    },
+    {
+      "id": 3,
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "pubDate": "Dec 16, 2026",
+      "excerpt": "Germany&#039;s Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a..."
+    },
+    {
+      "id": 4,
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "pubDate": "Dec 16, 2026",
+      "excerpt": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access k..."
+    },
+    {
+      "id": 5,
       "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
       "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "pubDate": "Dec 16, 2026",
       "excerpt": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe..."
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "Two Redis Engineers&#039; GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "pubDate": "Dec 16, 2026",
       "excerpt": "An attacker used two Redis engineers&#039; GitHub accounts on Monday to push secret-dumping workflows to nine of Redis&#039;s code repositories, accor..."
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "Rebuild the planet",
       "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
       "pubDate": "Dec 16, 2026",
       "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hop..."
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
       "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
       "pubDate": "Dec 16, 2026",
       "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library ..."
-    },
-    {
-      "id": 5,
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "pubDate": "Dec 16, 2026",
-      "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according t..."
-    },
-    {
-      "id": 6,
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "pubDate": "Dec 16, 2026",
-      "excerpt": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible F..."
-    },
-    {
-      "id": 7,
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "pubDate": "Dec 16, 2026",
-      "excerpt": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no ..."
-    },
-    {
-      "id": 8,
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "pubDate": "Dec 16, 2026",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE ..."
     }
   ]
 }
