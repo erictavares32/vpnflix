@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-18T12:16:07.651Z",
+  "lastUpdated": "2026-12-18T21:43:00.345Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "pubDate": "Dec 18, 2026",
+      "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being use..."
+    },
+    {
+      "id": 2,
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "pubDate": "Dec 18, 2026",
+      "excerpt": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB S..."
+    },
+    {
+      "id": 3,
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "pubDate": "Dec 18, 2026",
+      "excerpt": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, includ..."
+    },
+    {
+      "id": 4,
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "pubDate": "Dec 18, 2026",
+      "excerpt": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to ..."
+    },
+    {
+      "id": 5,
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "pubDate": "Dec 18, 2026",
+      "excerpt": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is no..."
+    },
+    {
+      "id": 6,
       "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
       "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
       "pubDate": "Dec 18, 2026",
       "excerpt": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and c..."
     },
     {
-      "id": 2,
+      "id": 7,
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "pubDate": "Dec 18, 2026",
       "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Securi..."
     },
     {
-      "id": 3,
+      "id": 8,
       "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
       "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "pubDate": "Dec 18, 2026",
       "excerpt": "An attacker used a stolen developer token to push unreviewed code to one of 1Password&#039;s production services and download customer account records..."
-    },
-    {
-      "id": 4,
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "pubDate": "Dec 18, 2026",
-      "excerpt": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp;amp; WHM in &quot;limited, targeted attacks,&quot; Acronis, the backup..."
-    },
-    {
-      "id": 5,
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "pubDate": "Dec 18, 2026",
-      "excerpt": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary..."
-    },
-    {
-      "id": 6,
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "pubDate": "Dec 18, 2026",
-      "excerpt": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that&#039;s believed to have witnessed ..."
-    },
-    {
-      "id": 7,
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "pubDate": "Dec 18, 2026",
-      "excerpt": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, i..."
-    },
-    {
-      "id": 8,
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "pubDate": "Dec 17, 2026",
-      "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login neede..."
     }
   ]
 }
