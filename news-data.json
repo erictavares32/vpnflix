@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-25T13:21:02.105Z",
+  "lastUpdated": "2026-12-25T22:37:07.197Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "pubDate": "Dec 25, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian universi..."
+    },
+    {
+      "id": 2,
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "pubDate": "Dec 25, 2026",
+      "excerpt": "Attackers exploited a bug in Coinbase&#039;s deposit processing today to steal the cryptocurrency exchange&#039;s own money, the company said.\n\nIt cal..."
+    },
+    {
+      "id": 3,
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "pubDate": "Dec 25, 2026",
+      "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page..."
+    },
+    {
+      "id": 4,
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus..."
     },
     {
-      "id": 2,
+      "id": 5,
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
       "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "An nginx server that rejected a client&#039;s certificate accepted the same client&#039;s next request, because the failed first attempt had changed w..."
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone&#039;s owner via AirDrop and push a file that opened without a tap, even on phones s..."
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&#039;s widely u..."
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
       "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&#039;s anacron that&#039;s capable of running a small, preselected..."
-    },
-    {
-      "id": 6,
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "pubDate": "Dec 24, 2026",
-      "excerpt": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print manag..."
-    },
-    {
-      "id": 7,
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "pubDate": "Dec 24, 2026",
-      "excerpt": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&#039;s part..."
-    },
-    {
-      "id": 8,
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "pubDate": "Dec 24, 2026",
-      "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijackin..."
     }
   ]
 }
