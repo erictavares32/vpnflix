@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-27T21:58:38.446Z",
+  "lastUpdated": "2026-12-28T05:28:18.509Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "Intruder Breached Mistral AI&#039;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an em..."
+    },
+    {
+      "id": 2,
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a We..."
+    },
+    {
+      "id": 3,
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code..."
+    },
+    {
+      "id": 4,
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who ..."
+    },
+    {
+      "id": 5,
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "pubDate": "Dec 26, 2026",
       "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra..."
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "pubDate": "Dec 26, 2026",
       "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as ..."
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing ..."
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "pubDate": "Dec 25, 2026",
       "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian universi..."
-    },
-    {
-      "id": 5,
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "pubDate": "Dec 25, 2026",
-      "excerpt": "Attackers exploited a bug in Coinbase&#039;s deposit processing today to steal the cryptocurrency exchange&#039;s own money, the company said.\n\nIt cal..."
-    },
-    {
-      "id": 6,
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "pubDate": "Dec 25, 2026",
-      "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page..."
-    },
-    {
-      "id": 7,
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "pubDate": "Dec 25, 2026",
-      "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus..."
-    },
-    {
-      "id": 8,
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "pubDate": "Dec 25, 2026",
-      "excerpt": "An nginx server that rejected a client&#039;s certificate accepted the same client&#039;s next request, because the failed first attempt had changed w..."
     }
   ]
 }
