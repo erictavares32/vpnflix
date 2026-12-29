@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-28T15:56:29.333Z",
+  "lastUpdated": "2026-12-29T01:36:43.231Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone&#039;s been digging through the board&#039;s em..."
+    },
+    {
+      "id": 2,
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target a..."
+    },
+    {
+      "id": 3,
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer..."
+    },
+    {
+      "id": 4,
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#039;s SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packag..."
+    },
+    {
+      "id": 5,
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "pubDate": "Dec 28, 2026",
+      "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used..."
+    },
+    {
+      "id": 6,
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
       "pubDate": "Dec 28, 2026",
       "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The ..."
     },
     {
-      "id": 2,
+      "id": 7,
       "title": "Intruder Breached Mistral AI&#039;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
       "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
       "pubDate": "Dec 28, 2026",
       "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an em..."
     },
     {
-      "id": 3,
+      "id": 8,
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
       "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
       "pubDate": "Dec 28, 2026",
       "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a We..."
-    },
-    {
-      "id": 4,
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "pubDate": "Dec 28, 2026",
-      "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code..."
-    },
-    {
-      "id": 5,
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "pubDate": "Dec 28, 2026",
-      "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who ..."
-    },
-    {
-      "id": 6,
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "pubDate": "Dec 26, 2026",
-      "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra..."
-    },
-    {
-      "id": 7,
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "pubDate": "Dec 26, 2026",
-      "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as ..."
-    },
-    {
-      "id": 8,
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "pubDate": "Dec 25, 2026",
-      "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing ..."
     }
   ]
 }
