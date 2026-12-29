@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-29T14:44:47.836Z",
+  "lastUpdated": "2026-12-29T23:15:33.458Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "pubDate": "Dec 29, 2026",
+      "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copie..."
+    },
+    {
+      "id": 2,
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "pubDate": "Dec 29, 2026",
+      "excerpt": "Anthropic on Tuesday said it has removed an &quot;intrusive module&quot; that was quietly slipped into the Claude Desktop app, and that it plans to re..."
+    },
+    {
+      "id": 3,
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&#039;t Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "pubDate": "Dec 29, 2026",
+      "excerpt": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the..."
+    },
+    {
+      "id": 4,
       "title": "New &quot;BunkerBuster&quot; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server&#039;s own firewall blocks, researchers ..."
     },
     {
-      "id": 2,
+      "id": 5,
       "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
       "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remot..."
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal ..."
     },
     {
-      "id": 4,
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "id": 7,
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secu..."
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in..."
-    },
-    {
-      "id": 6,
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "Halo has disclosed that it&#039;s seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Ser..."
-    },
-    {
-      "id": 7,
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its D..."
-    },
-    {
-      "id": 8,
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last ..."
     }
   ]
 }
