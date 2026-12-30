@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-30T13:52:42.076Z",
+  "lastUpdated": "2026-12-30T23:24:51.080Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "pubDate": "Dec 30, 2026",
+      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according t..."
+    },
+    {
+      "id": 2,
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "pubDate": "Dec 30, 2026",
+      "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive info..."
+    },
+    {
+      "id": 3,
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest..."
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
       "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that ha..."
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss..."
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "An intruder gained access to some of the Apache Software Foundation&#039;s internal systems, backups, and the credentials stored there, the foundation..."
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copie..."
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "pubDate": "Dec 29, 2026",
       "excerpt": "Anthropic on Tuesday said it has removed an &quot;intrusive module&quot; that was quietly slipped into the Claude Desktop app, and that it plans to re..."
-    },
-    {
-      "id": 7,
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&#039;t Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the..."
-    },
-    {
-      "id": 8,
-      "title": "New &quot;BunkerBuster&quot; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server&#039;s own firewall blocks, researchers ..."
     }
   ]
 }
