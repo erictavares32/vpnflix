@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-30T23:24:51.080Z",
+  "lastUpdated": "2026-12-31T05:38:38.012Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "pubDate": "Dec 31, 2026",
+      "excerpt": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and w..."
+    },
+    {
+      "id": 2,
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "pubDate": "Dec 31, 2026",
+      "excerpt": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to &quot;copy information from the..."
+    },
+    {
+      "id": 3,
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "pubDate": "Dec 31, 2026",
+      "excerpt": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Sh..."
+    },
+    {
+      "id": 4,
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according t..."
     },
     {
-      "id": 2,
+      "id": 5,
       "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
       "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive info..."
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest..."
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
       "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that ha..."
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "pubDate": "Dec 30, 2026",
       "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss..."
-    },
-    {
-      "id": 6,
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "pubDate": "Dec 30, 2026",
-      "excerpt": "An intruder gained access to some of the Apache Software Foundation&#039;s internal systems, backups, and the credentials stored there, the foundation..."
-    },
-    {
-      "id": 7,
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copie..."
-    },
-    {
-      "id": 8,
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "pubDate": "Dec 29, 2026",
-      "excerpt": "Anthropic on Tuesday said it has removed an &quot;intrusive module&quot; that was quietly slipped into the Claude Desktop app, and that it plans to re..."
     }
   ]
 }
