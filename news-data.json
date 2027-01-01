@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2027-01-01T05:57:41.237Z",
+  "lastUpdated": "2027-01-01T14:50:13.382Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "pubDate": "Jan 1, 2027",
+      "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, auto..."
+    },
+    {
+      "id": 2,
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "pubDate": "Jan 1, 2027",
+      "excerpt": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after a..."
+    },
+    {
+      "id": 3,
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "pubDate": "Jan 1, 2027",
+      "excerpt": "Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over ..."
+    },
+    {
+      "id": 4,
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "pubDate": "Jan 1, 2027",
+      "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports ..."
+    },
+    {
+      "id": 5,
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "pubDate": "Jan 1, 2027",
+      "excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an ..."
+    },
+    {
+      "id": 6,
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "pubDate": "Jan 1, 2027",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security fla..."
+    },
+    {
+      "id": 7,
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "Some of the software showing up in this week&#039;s crime reports is stuff you&#039;d happily pay for. Remote support tools, for one. The people using..."
     },
     {
-      "id": 2,
+      "id": 8,
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "pubDate": "Dec 31, 2026",
       "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Le..."
-    },
-    {
-      "id": 3,
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise..."
-    },
-    {
-      "id": 4,
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this wee..."
-    },
-    {
-      "id": 5,
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware..."
-    },
-    {
-      "id": 6,
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "Google has announced that it&#039;s upgrading Android&#039;s network stack to be quantum-resistant to combat the threat posed by the advent of a futur..."
-    },
-    {
-      "id": 7,
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and w..."
-    },
-    {
-      "id": 8,
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to &quot;copy information from the..."
     }
   ]
 }
