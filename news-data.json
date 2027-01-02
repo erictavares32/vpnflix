@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2027-01-01T23:23:58.568Z",
+  "lastUpdated": "2027-01-02T05:27:49.113Z",
   "source": "The Hacker News",
   "articles": [
     {
       "id": 1,
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "pubDate": "Jan 2, 2027",
+      "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple&#039;s Safari web brows..."
+    },
+    {
+      "id": 2,
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, auto..."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
       "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after a..."
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over ..."
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports ..."
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
       "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an ..."
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
       "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security fla..."
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "pubDate": "Jan 1, 2027",
       "excerpt": "Some of the software showing up in this week&#039;s crime reports is stuff you&#039;d happily pay for. Remote support tools, for one. The people using..."
-    },
-    {
-      "id": 8,
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "pubDate": "Dec 31, 2026",
-      "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Le..."
     }
   ]
 }
